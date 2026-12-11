@@ -370,3 +370,181 @@ Copiar o bloco abaixo sempre que uma nova semana for iniciada.
 ## Próximas ações
 
 - ...
+
+
+# Semana 11 — 25/11/2026 a 02/12/2026
+
+## Planejado
+
+- 
+
+## Concluído
+
+- 
+
+## Não concluído
+
+- ...
+
+## Problemas ou impedimentos
+
+- ...
+
+## Decisões técnicas da semana
+
+- ...
+
+## Testes realizados
+
+| Teste | Resultado |
+|---|---|
+| ... | ... |
+
+## Próximas ações
+
+- ...
+
+# Semana 12 — 02/12/2026 a 09/12/2026
+
+## Planejado
+
+- 
+
+## Concluído
+
+- 
+
+## Não concluído
+
+- ...
+
+## Problemas ou impedimentos
+
+- ...
+
+## Decisões técnicas da semana
+
+- ...
+
+## Testes realizados
+
+| Teste | Resultado |
+|---|---|
+| ... | ... |
+
+## Próximas ações
+
+- ...
+
+
+# Semana 13 — 09/12/2026 a 16/12/2026
+
+## Planejado
+
+- Teste de dirigibilidade 
+
+## Concluído
+
+- chassi novo
+
+## Não concluído
+
+- Não foi possível testar a dirigibilidade nem a câmera
+
+## Problemas ou impedimentos
+
+- Servo motor do eixo quebrou, problemas com o código MQTT, problemas na estrutura do carrinho.
+
+## Decisões técnicas da semana
+
+- Desistir da ESPCAM, tentar usar uma camera alternativa
+
+## Testes realizados
+
+| Teste | Resultado |
+|MQTT|acelerador funcionava mas volante não, por causa do servo motor que não estava funcionando|
+| ... | ... |
+
+## Próximas ações
+
+- trocar servo motor
+- testar componentes
+- testar câmera
+- testar dirigibilidade
+- praticar dirigibilidade
+
+# Semana 13 — 09/12/2026 a 16/12/2026
+
+## Planejado
+
+- Teste de dirigibilidade 
+
+## Concluído
+
+- chassi novo
+
+## Não concluído
+
+- Não foi possível testar a dirigibilidade nem a câmera
+
+## Problemas ou impedimentos
+
+- Servo motor do eixo quebrou, problemas com o código MQTT, problemas na estrutura do carrinho.
+
+## Decisões técnicas da semana
+
+- Desistir da ESPCAM, tentar usar uma camera alternativa
+
+## Testes realizados
+
+| Teste | Resultado |
+|MQTT|acelerador funcionava mas volante não, por causa do servo motor que não estava funcionando|
+| ... | ... |
+
+## Próximas ações
+
+- trocar servo motor
+- testar componentes
+- testar câmera
+- testar dirigibilidade
+- praticar dirigibilidade
+
+# Semana 14 — 17/12/2026 a 18/12/2026
+
+## Planejado
+
+- trocar servo motor
+- testar componentes
+- testar câmera
+- testar dirigibilidade
+- praticar dirigibilidade
+
+## Concluído
+
+-
+
+## Não concluído
+
+- 
+
+## Problemas ou impedimentos
+
+- 
+## Decisões técnicas da semana
+
+- 
+
+## Testes realizados
+
+| Teste | Resultado |
+|MQTT|acelerador funcionava mas volante não, por causa do servo motor que não estava funcionando|
+| ... | ... |
+
+## Próximas ações
+
+- trocar servo motor
+- testar componentes
+- testar câmera
+- testar dirigibilidade
+- praticar dirigibilidade
+
